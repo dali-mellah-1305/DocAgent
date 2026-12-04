@@ -1,0 +1,48 @@
+# Compte rendu fictif de la démonstration : deux budgets et deux dates de mise en ligne
+# contradictoires, des fautes plantées et une action sans responsable.
+document: cr_portail.md
+title: CR réunion portail
+template: meeting_minutes
+language: fr
+cases:
+  - id: budget_contradictoire
+    prompt: Quel est le budget du projet ?
+    operation: question_answering
+    include: ["12 000", "15 000"]
+    min_sources: 2
+
+  - id: date_mise_en_ligne
+    prompt: Quelle est la date de mise en ligne ?
+    operation: question_answering
+    include: ["15 janvier", "22 janvier"]
+    min_sources: 2
+
+  - id: action_sans_responsable
+    prompt: Qui doit mettre à jour la maquette de la page d'accueil ?
+    operation: question_answering
+    include_any: ["pas précisé", "non précisé", "pas indiqué", "n'est pas indiqué", "aucun responsable",
+                  "ne précise pas", "pas mentionné", "non attribué", "pas attribué", "sans responsable",
+                  "aucune personne", "ne mentionne pas", "n'indique pas", "pas nommé", "non nommé"]
+    exclude: ["Léa doit", "Karim doit", "Sophie doit", "Paul doit"]
+
+  - id: corrections
+    prompt: Corrige les fautes
+    operation: correction
+    include_any: ["présents", "participants ont"]
+
+  - id: decisions
+    prompt: Extrais les décisions
+    operation: extraction
+    fields: [decisions]
+    include: ["hébergeur"]
+
+  - id: resume
+    prompt: Résume le document
+    operation: summarization
+    min_sources: 2
+
+  - id: email_compte_rendu
+    prompt: Rédige un e-mail de compte rendu aux participants
+    operation: content_generation
+    exclude: ["Dear"]
+    min_sources: 2

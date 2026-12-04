@@ -1,0 +1,13 @@
+id: descriptive_sheet
+name: Fiche descriptive
+version: 1
+languages: [fr, en]
+detect_hints: [fiche, description, caractéristiques]
+sections:
+  - { id: header, title: null }
+  - { id: description, title: Description }
+  - { id: features, title: Caractéristiques }
+  - { id: other, title: Autres informations }
+checklist:
+  - { id: name, label: Nom de l'objet décrit, severity: warning, answer_type: text }
+  - { id: contact, label: Contact, severity: info, answer_type: text }

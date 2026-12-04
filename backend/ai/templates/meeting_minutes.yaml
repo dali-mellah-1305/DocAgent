@@ -1,0 +1,20 @@
+id: meeting_minutes
+name: Compte rendu de réunion
+version: 1
+languages: [fr, en]
+detect_hints: [réunion, ordre du jour, participants, compte rendu, décisions, actions]
+sections:
+  - { id: header,       title: null }
+  - { id: participants, title: Participants }
+  - { id: discussion,   title: Points abordés }
+  - { id: decisions,    title: Décisions }
+  - { id: actions,      title: Actions, item_format: "{action} — Responsable : {owner} — Échéance : {due}" }
+  - { id: open_points,  title: Points ouverts }
+  - { id: other,        title: Autres informations }
+checklist:
+  - { id: meeting_date,     label: Date de la réunion,               severity: warning, answer_type: date }
+  - { id: participants,     label: Liste des participants,           severity: warning, answer_type: text }
+  - { id: decisions,        label: Décisions prises,                 severity: info,    answer_type: text }
+  - { id: action_owners,    label: Responsable de chaque action,     severity: warning, answer_type: person }
+  - { id: action_due_dates, label: Échéance de chaque action,        severity: warning, answer_type: date }
+  - { id: next_meeting,     label: Date de la prochaine réunion,     severity: info,    answer_type: date }

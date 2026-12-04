@@ -1,0 +1,53 @@
+# CV fictif : extraction ciblée (sans nom ni coordonnées), question et rédaction.
+document: cv.md
+title: CV Camille Martin
+template: descriptive_sheet
+language: en
+cases:
+  - id: certifications
+    prompt: extracter seulement les certif
+    operation: extraction
+    fields: [certifications]
+    include: ["Statistics (365 Data Science)", "Data Analyst in Python (DataCamp)"]
+    exclude: ["camille.martin@example.org", "Camille Martin", "+33"]
+
+  - id: skills
+    prompt: les skills
+    operation: extraction
+    fields: [skills]
+    include: ["Python", "Docker", "Power BI"]
+    exclude: ["camille.martin@example.org", "French (Native)"]
+
+  - id: langues
+    prompt: les langues parlées
+    operation: extraction
+    fields: [languages]
+    include: ["French (Native)", "English (Fluent, C1)"]
+    exclude: ["Docker"]
+
+  - id: competences_et_langues
+    prompt: Donne-moi les compétences et les langues
+    operation: extraction
+    fields: [skills, languages]
+    include: ["SQL", "French (Native)"]
+    exclude: ["camille.martin@example.org"]
+
+  - id: question_formation
+    prompt: Quelle est sa formation ?
+    operation: question_answering
+    include: ["Example School of Engineering"]
+    min_sources: 1
+
+  - id: lettre_motivation
+    prompt: tu peux transformer cv en lettre de motivation
+    operation: content_generation
+    include_any: ["Madame", "Monsieur"]
+    exclude: ["Dear", "rigoureux", "rigoureuse", "passionné", "passionnée"]
+    min_sources: 2
+
+  - id: cover_letter_en
+    prompt: Write a cover letter from my CV
+    operation: content_generation
+    include_any: ["Dear", "Sincerely"]
+    exclude: ["Madame", "Cordialement"]
+    min_sources: 2

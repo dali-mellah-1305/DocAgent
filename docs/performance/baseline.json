@@ -1,0 +1,99 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "results": [
+    {
+      "case": "question_longue",
+      "status": "completed",
+      "success": true,
+      "duration_ms": 9081,
+      "words": 1689,
+      "channels": [
+        "answer"
+      ],
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 4253,
+        "output_tokens": 321,
+        "cache_read_input_tokens": 0,
+        "estimated_cost_usd": 0.0,
+        "duration_ms": 0
+      },
+      "failure": null,
+      "models": [
+        {
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
+    },
+    {
+      "case": "correction_ciblee",
+      "status": "completed",
+      "success": true,
+      "duration_ms": 9589,
+      "words": 49,
+      "channels": [
+        "suggestions"
+      ],
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 1659,
+        "output_tokens": 317,
+        "cache_read_input_tokens": 0,
+        "estimated_cost_usd": 0.0,
+        "duration_ms": 0
+      },
+      "failure": null,
+      "models": [
+        {
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
+    },
+    {
+      "case": "extraction_libre",
+      "status": "awaiting_input",
+      "success": false,
+      "duration_ms": 4932,
+      "words": 49,
+      "channels": [],
+      "usage": {
+        "llm_calls": 1,
+        "input_tokens": 761,
+        "output_tokens": 178,
+        "cache_read_input_tokens": 0,
+        "estimated_cost_usd": 0.0,
+        "duration_ms": 0
+      },
+      "failure": null,
+      "models": []
+    },
+    {
+      "case": "resume_detaille",
+      "status": "completed",
+      "success": true,
+      "duration_ms": 5707,
+      "words": 49,
+      "channels": [
+        "summary"
+      ],
+      "usage": {
+        "llm_calls": 1,
+        "input_tokens": 912,
+        "output_tokens": 625,
+        "cache_read_input_tokens": 0,
+        "estimated_cost_usd": 0.0,
+        "duration_ms": 0
+      },
+      "failure": null,
+      "models": [
+        {
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ]
+    }
+  ]
+}

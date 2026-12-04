@@ -1,0 +1,29 @@
+# Rapport technique fictif en anglais, sections numérotées, une contradiction plantée
+# entre les sections 5 (réponse en 200 ms) et 6 (prévision à la demande jusqu'à 800 ms).
+document: rapport.md
+title: SmartCity AI — Technical Report
+template: free_text
+language: en
+cases:
+  - id: idee_du_projet
+    prompt: idee de projet quel est
+    operation: question_answering
+    include_any: ["SmartCity", "Northbridge", "urbaine", "urban"]
+    exclude: ["ne suffisent pas", "passages fournis"]
+    min_sources: 1
+
+  - id: budget
+    prompt: Quel est le budget du projet ?
+    operation: question_answering
+    include: ["480"]
+    min_sources: 1
+
+  - id: contradiction_sections_5_6
+    prompt: Identify all contradictions between Sections 5 and 6
+    operation: consistency_check
+    include: ["200", "800"]
+
+  - id: resume_section_3
+    prompt: Résume la section 3
+    operation: summarization
+    min_sources: 1

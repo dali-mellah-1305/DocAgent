@@ -1,0 +1,16 @@
+id: administrative_document
+name: Document administratif (courrier, note)
+version: 1
+languages: [fr, en]
+detect_hints: [madame, monsieur, objet, courrier, veuillez agréer]
+sections:
+  - { id: header, title: null }
+  - { id: subject, title: Objet }
+  - { id: body, title: Contenu }
+  - { id: action, title: Démarches à effectuer }
+  - { id: other, title: Autres informations }
+checklist:
+  - { id: date, label: Date du document, severity: warning, answer_type: date }
+  - { id: recipient, label: Destinataire, severity: warning, answer_type: text }
+  - { id: subject, label: Objet, severity: info, answer_type: text }
+  - { id: sender, label: Expéditeur ou signataire, severity: warning, answer_type: person }

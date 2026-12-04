@@ -1,0 +1,17 @@
+id: activity_report
+name: Rapport d'activité
+version: 1
+languages: [fr, en]
+detect_hints: [rapport d'activité, bilan, période, réalisations, indicateurs]
+sections:
+  - { id: header, title: null }
+  - { id: summary, title: Synthèse }
+  - { id: achievements, title: Réalisations }
+  - { id: difficulties, title: Difficultés }
+  - { id: next_steps, title: Perspectives }
+  - { id: other, title: Autres informations }
+checklist:
+  - { id: period, label: Période couverte, severity: warning, answer_type: text }
+  - { id: author, label: Auteur du rapport, severity: info, answer_type: person }
+  - { id: achievements, label: Réalisations, severity: warning, answer_type: text }
+  - { id: next_steps, label: Prochaines étapes, severity: info, answer_type: text }

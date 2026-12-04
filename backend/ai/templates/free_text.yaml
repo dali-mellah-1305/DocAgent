@@ -1,0 +1,7 @@
+id: free_text
+name: Texte libre
+version: 1
+languages: [fr, en]
+detect_hints: []
+sections: []
+checklist: []

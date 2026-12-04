@@ -1,0 +1,16 @@
+id: incident_report
+name: Rapport d'incident / signalement
+version: 1
+languages: [fr, en]
+detect_hints: [incident, signalement, panne, accident, victime]
+sections:
+  - { id: header, title: null }
+  - { id: facts, title: Faits }
+  - { id: impact, title: Conséquences }
+  - { id: actions, title: Mesures prises }
+  - { id: other, title: Autres informations }
+checklist:
+  - { id: incident_date, label: Date et heure de l'incident, severity: critical, answer_type: date }
+  - { id: location, label: Lieu, severity: warning, answer_type: text }
+  - { id: reporter, label: Personne déclarante, severity: warning, answer_type: person }
+  - { id: measures, label: Mesures prises, severity: warning, answer_type: text }

@@ -1,0 +1,116 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "passed": 8,
+  "total": 8,
+  "cases": [
+    {
+      "case": "rubrique",
+      "success": true,
+      "status": "completed",
+      "expected": [
+        "ÉcoAudit Niveau 2 (Institut Atlas)",
+        "Cartographie Numérique (Campus Orion)"
+      ],
+      "returned": [
+        "ÉcoAudit Niveau 2 (Institut Atlas)",
+        "Cartographie Numérique (Campus Orion)"
+      ],
+      "correct_scope": true,
+      "citations_verified": true,
+      "llm_calls": 1
+    },
+    {
+      "case": "ligne",
+      "success": true,
+      "status": "completed",
+      "expected": [
+        "Design Système (École Béryl)",
+        "Test Logiciel Niveau 1 (Alto)"
+      ],
+      "returned": [
+        "Design Système (École Béryl)",
+        "Test Logiciel Niveau 1 (Alto)"
+      ],
+      "correct_scope": true,
+      "citations_verified": true,
+      "llm_calls": 1
+    },
+    {
+      "case": "prose",
+      "success": true,
+      "status": "completed",
+      "expected": [
+        "Gestion de Crise (Institut Nord)"
+      ],
+      "returned": [
+        "Gestion de Crise (Institut Nord)"
+      ],
+      "correct_scope": true,
+      "citations_verified": true,
+      "llm_calls": 1
+    },
+    {
+      "case": "absence",
+      "success": true,
+      "status": "completed",
+      "expected": [],
+      "returned": [],
+      "correct_scope": true,
+      "citations_verified": true,
+      "llm_calls": 1
+    },
+    {
+      "case": "en_cours",
+      "success": true,
+      "status": "completed",
+      "expected": [],
+      "returned": [],
+      "correct_scope": true,
+      "citations_verified": true,
+      "llm_calls": 1
+    },
+    {
+      "case": "anglais",
+      "success": true,
+      "status": "completed",
+      "expected": [
+        "Coastal Risk Practitioner (Delta School)"
+      ],
+      "returned": [
+        "Coastal Risk Practitioner (Delta School)"
+      ],
+      "correct_scope": true,
+      "citations_verified": true,
+      "llm_calls": 1
+    },
+    {
+      "case": "noms",
+      "success": true,
+      "status": "completed",
+      "expected": [
+        "Logistique Durable (École Hélios)"
+      ],
+      "returned": [
+        "Logistique Durable (École Hélios)"
+      ],
+      "correct_scope": true,
+      "citations_verified": true,
+      "llm_calls": 2
+    },
+    {
+      "case": "separation",
+      "success": true,
+      "status": "completed",
+      "expected": [
+        "Archivage Électronique (Académie Jade)"
+      ],
+      "returned": [
+        "Archivage Électronique (Académie Jade)"
+      ],
+      "correct_scope": true,
+      "citations_verified": true,
+      "llm_calls": 2
+    }
+  ]
+}
